@@ -2,9 +2,9 @@ import os
 import subprocess
 import uuid
 
-def run_code(code : str , timeout : int = 60):
+def run_code(code : str , timeout : int = 60, path : str="sales.csv"):
     name=f"sandbox-{uuid.uuid4().hex[:8]}"
-    csv_path=os.path.abspath("sales.csv")
+    csv_path=os.path.abspath(path)
     command=[
         "docker","run","--rm","--name", name,
         "--network","none",
