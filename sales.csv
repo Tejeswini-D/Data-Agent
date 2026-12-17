@@ -1,4 +1,13 @@
-product,region,revenue
-Pen,North,120
-Book,South,450
-Pen,South,200
+product,region,month,units,revenue
+Pen,North,Jan,12,120
+Book,South,Jan,9,450
+Pen,South,Jan,20,200
+Bag,East,Jan,3,900
+Book,North,Feb,5,250
+Pen,East,Feb,15,150
+Bag,South,Feb,2,600
+Book,East,Feb,,300
+Pen,North,Mar,8,80
+Bag,North,Mar,4,1200
+Book,South,Mar,7,350
+Pen,West,Mar,10,
