@@ -7,16 +7,16 @@ PASS|How many rows have missing revenue?|got1
 PASS|What is the average revenue, ignoring missing values?|got418.1818181818182
 PASS|How many Pen units were sold?|got65
 PASS|What is the South region's total revenue?|got1600.0
-PASS|Which region made the most profit?|gotCANNOT
+FAIL|Which region made the most profit?|gotNorth
 PASS|What is the average revenue per unit for Bags?|got300.0
-PASS|Which region sold the most units?|gotSouth
+FAIL|Which region sold the most units?|gotSouth
 PASS|By how much did revenue change from Jan to Feb?|got-370.0
 PASS|What percentage of total revenue came from Books?|got29.347826086956523
 PASS|How many regions have total revenue above 1000?|got3
 PASS|Which product had the biggest revenue increase from Jan to Mar?|gotBag
 PASS|Which product sold the most units in Feb?|gotPen
 PASS|What is the median revenue, ignoring missing values?|got300.0
-PASS|What is the total revenue for Mar in the West region?|gotCANNOT
+FAIL|What is the total revenue for Mar in the West region?|got0.0
 PASS|How many customers bought Pens?|gotCANNOT
 
-SCORE: 20/20
+SCORE: 17/20

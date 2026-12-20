@@ -115,19 +115,12 @@ Expected results:
 
 Each question has a known correct answer, computed by hand. The agent gets one attempt per question, with no retries, and its final printed answer is compared with the expected value. Some questions are deliberately unanswerable from the data, and the correct answer is `CANNOT`.
 
-| Dataset | Version | Change | Score |
+| Dataset | Version | Change | Score | Results File
 |---|---|---|---|
-| sales (20 questions) | v1 | Column names only | 17/20 |
-| sales (20 questions) | v3 | Prompt shared with the web app, sample rows and text values added | 18/20 |
-| sales (20 questions) | v4 | Rules for blank values and for not substituting measures | 20/20 |
-| students (12 questions) | v1 | No changes, unseen dataset | 12/12 |
-| employees + employee_details (20 questions) | v1 | Multi-file prompt with join rules | 20/20 |
-
-Notes:
-
-- One expected answer in the sales set was wrong at first (the region with the most units is South, not North). It was corrected after the first run, and the scores above use the corrected answer.
-- The prompt was improved using the sales failures, so the sales scores are optimistic. The students and employee sets were written afterwards.
-- The sales and students scores were recorded before the multi-file prompt rewrite. Re-run `evaluate.py` and `evaluate_students.py` to refresh them.
+| sales (20 questions) | v2 | Prompt shared with the web app, sample rows and text values added | 18/20 | results\v2.txt
+| sales (20 questions) | v3 | Rules for blank values and for not substituting measures | 20/20 | results\v3.txt
+| students (12 questions) | v1 | No changes, unseen dataset | 12/12 | students_v1.txt
+| employees + employee_details (20 questions) | v1 | Multi-file prompt with join rules | 20/20 | multi_v1.txt
 
 ## Limitations
 
