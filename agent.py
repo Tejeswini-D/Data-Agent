@@ -39,6 +39,9 @@ def build_context(paths):
         "hyphen '-', never special dashes or symbols). Print each "
         "assumption on its own line starting with '- ', and give the "
         "final answer on one clear line."
+        "When printing lists or collections, convert NumPy values to "
+        "plain Python values first (use .tolist() or int()/float()), so "
+        "output never shows 'np.int64(...)'.""
     )
 
 def ask_model(messages):
