@@ -29,7 +29,7 @@ for question, expected in tests:
             "with only the value, or 'ANSWER: CANNOT' if the data cannot "
             "answer it. Reply with only Python code.")
     code=ask_model([{"role":"user","content":prompt}])
-    ok,output=run_code(code, path="students.csv")
+    ok,output=run_code(code, paths="students.csv")
 
     lines=output.strip().splitlines()
     got=lines[-1].replace("ANSWER:","").strip() if ok and lines else "ERROR"
