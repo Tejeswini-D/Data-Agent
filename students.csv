@@ -1,0 +1,11 @@
+name,department,year,marks,attendance,fee_paid
+Asha,CSE,1,82,90,50000
+Ravi,ECE,2,74,85,45000
+Meena,CSE,3,91,95,50000
+John,MECH,2,65,70,40000
+Sara,ECE,1,88,92,45000
+Imran,CSE,2,,60,50000
+Divya,MECH,3,79,88,
+Kiran,ECE,3,55,65,45000
+Nila,CSE,1,68,78,50000
+Arun,MECH,1,72,,40000

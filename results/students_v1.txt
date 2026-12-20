@@ -1,0 +1,14 @@
+﻿PASS|How many students are there?|got10
+PASS|How many students are in CSE?|got4
+PASS|Who scored the highest marks?|gotMeena
+PASS|What is the average marks of CSE students?|got80.33333333333333
+PASS|What is the total fee paid by ECE students?|got135000.0
+PASS|How many students have attendance below 75?|got3
+PASS|Which department has the highest average marks?|gotCSE
+PASS|How many students have missing marks?|got1
+PASS|What is the average marks of third year students?|got75.0
+PASS|What did Imran score?|gotCANNOT
+PASS|How many students live in the hostel?|gotCANNOT
+PASS|How many female students are there?|gotCANNOT
+
+SCORE: 12/12

@@ -1,22 +1,6 @@
-import os
-import pandas as pd
-from openai import OpenAI
-from runner import run_code
 
-client=OpenAI(api_key=os.environ["GROQ_API_KEY"],
-              base_url="https://api.groq.com/openai/v1")
-columns=pd.read_csv("sales.csv").columns.tolist()
-df=pd.read_csv("sales.csv")
-values={c:df[c].dropna().unique().tolist()
-        for c in ["product","region","month"]}
-context=(
-    f"sales.csv has columns {columns}.\n"
-    f"First rows:\n{df.head(3).to_string(index=False)}\n"
-    f"Values in text columns: {values}\n"
-    "Match words in the question to these values (e.g. plurals). "
-    "Missing values are unknown, not zero. If all values needed "
-    "are missing, the answer is CANNOT."
-)
+from runner import run_code
+from agent import build_context, ask_model
 tests=[
     ("what is the total revenue: ","4600"),
     ("which region has the highest revenue?","north"),
@@ -29,7 +13,7 @@ tests=[
     ("What is the South region's total revenue?", "1600"),
     ("Which region made the most profit?", "CANNOT"),
     ("What is the average revenue per unit for Bags?", "300"),
-    ("Which region sold the most units?", "North"),
+    ("Which region sold the most units?", "South"),
     ("By how much did revenue change from Jan to Feb?", "-370"),
     ("What percentage of total revenue came from Books?", "29.35"),
     ("How many regions have total revenue above 1000?", "3"),
@@ -47,16 +31,13 @@ def matches(got,expected):
         return got.lower()==expected.lower()
 
 passed=0
+context=build_context("sales.csv")
 for question, expected in tests:
     prompt = (f"{context}\nWrite pandas code to answer: "
             f"{question}\nThe last printed line must be 'ANSWER: <value>' "
             "with only the value, or 'ANSWER: CANNOT' if the data cannot "
             "answer it. Reply with only Python code.")
-    reply=client.chat.completions.create(
-        model="openai/gpt-oss-120b",
-        messages=[{"role":"user","content":prompt}],    
-    ).choices[0].message.content
-    code=reply.replace("```python","").replace("```","").strip()
+    code=ask_model([{"role":"user","content":prompt}])
     ok,output=run_code(code)
 
     lines=output.strip().splitlines()

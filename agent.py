@@ -13,6 +13,11 @@ def build_context(path):
         "Match words in the question to these values (e.g. plurals). "
         "Missing values are unknown, not zero. If all values needed "
         "are missing, say the data cannot answer."
+        "Never substitute one measure for another: revenue is not profit"
+        "and without cost data profit cannot be answered"
+        "before summing, drop missing values and check whether any remain;"
+        "a sum of only blanks must be reported as unanswerable not 0"
+        "(use sum(min_count=1))."
     )
 
 def ask_model(messages):
