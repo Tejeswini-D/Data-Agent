@@ -115,12 +115,12 @@ Expected results:
 
 Each question has a known correct answer, computed by hand. The agent gets one attempt per question, with no retries, and its final printed answer is compared with the expected value. Some questions are deliberately unanswerable from the data, and the correct answer is `CANNOT`.
 
-| Dataset | Version | Change | Score | Results File |
-|---|---|---|---|
-| sales (20 questions) | v2 | Prompt shared with the web app, sample rows and text values added | 18/20 | results\v2.txt |
-| sales (20 questions) | v3 | Rules for blank values and for not substituting measures | 20/20 | results\v3.txt |
-| students (12 questions) | v1 | No changes, unseen dataset | 12/12 | students_v1.txt |
-| employees + employee_details (20 questions) | v1 | Multi-file prompt with join rules | 20/20 | multi_v1.txt |
+| Dataset | Version | Change | Score | Results file |
+|---|---|---|---|---|
+| sales (20 questions) | v2 | Prompt shared with the web app, sample rows and text values added | 18/20 | [v2.txt](results/v2.txt) |
+| sales (20 questions) | v3 | Rules for blank values and for not substituting measures | 20/20 | [v3.txt](results/v3.txt) |
+| students (12 questions) | v1 | No changes, unseen dataset | 12/12 | [students_v1.txt](results/students_v1.txt) |
+| employees + employee_details (20 questions) | v1 | Multi-file prompt with join rules | 20/20 | [multi_v1.txt](results/multi_v1.txt) |
 
 ## Limitations
 
