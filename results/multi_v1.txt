@@ -1,0 +1,22 @@
+﻿PASS | How many employees are there? | got 12 | expected 12
+PASS | How many employees are older than 30? | got 4 | expected 4
+PASS | Who is the youngest employee? | got aarna | expected aarna
+PASS | Who has the highest salary? | got rohan | expected rohan
+PASS | What is the total bonus paid? | got 19400 | expected 19400
+PASS | Which employee has the lowest salary? | got veekshita | expected veekshita
+PASS | What is the average salary? | got 36600.0 | expected 36600
+PASS | What is sara's salary plus bonus? | got 89000 | expected 89000
+PASS | Who has the highest salary plus bonus? | got rohan | expected rohan
+PASS | What is the average salary of employees under 18? | got 60000.0 | expected 60000
+PASS | What is the average salary of employees aged 20 to 29, inclusive? | got 34666.666666666664 | expected 34666.67
+PASS | What is the average salary of employees older than 30? | got 26666.666666666668 | expected 26666.67
+PASS | Which city has the highest average salary? | got mumbai | expected mumbai
+PASS | What is the total salary of employees living in muscat? | got 80000 | expected 80000
+PASS | How many employees have a salary record? | got 10 | expected 10
+PASS | How many employees have no salary record? | got 2 | expected 2
+PASS | Which employees have no salary record? | got anastasia,aisha | expected anastasia|aisha
+PASS | What department does rohan work in? | got CANNOT | expected CANNOT
+PASS | Who is the oldest female employee? | got CANNOT | expected CANNOT
+PASS | What is aisha's salary? | got CANNOT | expected CANNOT
+
+SCORE: 20/20

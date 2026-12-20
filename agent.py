@@ -41,7 +41,7 @@ def build_context(paths):
         "final answer on one clear line."
         "When printing lists or collections, convert NumPy values to "
         "plain Python values first (use .tolist() or int()/float()), so "
-        "output never shows 'np.int64(...)'.""
+        "output never shows 'np.int64(...)'."
     )
 
 def ask_model(messages):
